@@ -1,0 +1,504 @@
+/* ===========================================
+   ANIMATION.CSS
+   PT Digital Corp
+=========================================== */
+
+/* Fade In */
+
+.fade-in{
+    opacity:0;
+    transform:translateY(40px);
+    animation:fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Fade Left */
+
+.fade-left{
+
+    opacity:0;
+
+    transform:translateX(-60px);
+
+    animation:fadeLeft 1s ease forwards;
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* Fade Right */
+
+.fade-right{
+
+    opacity:0;
+
+    transform:translateX(60px);
+
+    animation:fadeRight 1s ease forwards;
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* Zoom In */
+
+.zoom{
+
+    animation:zoom 1s ease;
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(.8);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* Floating Animation */
+
+.floating{
+
+    animation:floating 4s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Rotation */
+
+.rotate{
+
+    animation:rotate 12s linear infinite;
+
+}
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* Pulse */
+
+.pulse{
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* Hero Title */
+
+.hero-content h1{
+
+    animation:heroTitle 1.3s ease;
+
+}
+
+@keyframes heroTitle{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Hero Paragraph */
+
+.hero-content p{
+
+    animation:heroText 1.8s ease;
+
+}
+
+@keyframes heroText{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Button Animation */
+
+.btn-primary{
+
+    transition:.4s;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-6px) scale(1.05);
+
+    box-shadow:0 0 35px rgba(0,217,255,.7);
+
+}
+
+/* Secondary Button */
+
+.btn-secondary{
+
+    transition:.4s;
+
+}
+
+.btn-secondary:hover{
+
+    transform:translateY(-6px);
+
+}
+
+/* Card Hover */
+
+.card,
+
+.service-card,
+
+.portofolio-card,
+
+.why-card{
+
+    transition:.45s;
+
+}
+
+.card:hover,
+
+.service-card:hover,
+
+.portofolio-card:hover,
+
+.why-card:hover{
+
+    transform:
+
+    translateY(-15px)
+
+    scale(1.02);
+
+}
+
+/* Icon Animation */
+
+.icon{
+
+    transition:.4s;
+
+}
+
+.service-card:hover .icon{
+
+    transform:scale(1.25) rotate(8deg);
+
+}
+
+/* Portofolio Image */
+
+.portofolio-card{
+
+    overflow:hidden;
+
+}
+
+.portofolio-card img{
+
+    transition:.6s;
+
+}
+
+.portofolio-card:hover img{
+
+    transform:scale(1.12);
+
+}
+
+/* Overlay */
+
+.overlay{
+
+    transition:.5s;
+
+}
+
+.portofolio-card:hover .overlay{
+
+    opacity:1;
+
+}
+
+/* Navbar */
+
+.navbar{
+
+    animation:navbarDown .8s ease;
+
+}
+
+@keyframes navbarDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-100px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Statistics */
+
+.stat{
+
+    transition:.5s;
+
+}
+
+.stat:hover{
+
+    transform:translateY(-12px);
+
+}
+
+/* Contact */
+
+.contact-info,
+
+.contact-form{
+
+    animation:fadeIn 1.2s ease;
+
+}
+
+/* Footer */
+
+footer{
+
+    animation:fadeIn 2s ease;
+
+}
+
+/* Infinite Gradient */
+
+.gradient-bg{
+
+    background:linear-gradient(
+    270deg,
+    #0f172a,
+    #132238,
+    #1b3150,
+    #0f172a
+    );
+
+    background-size:600% 600%;
+
+    animation:gradient 12s ease infinite;
+
+}
+
+@keyframes gradient{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+/* Glow */
+
+.glow{
+
+    animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+    from{
+
+        box-shadow:0 0 10px #00D9FF;
+
+    }
+
+    to{
+
+        box-shadow:0 0 35px #00D9FF;
+
+    }
+
+}
+
+/* Smooth Transition */
+
+*{
+
+    transition:
+
+    background .3s,
+
+    color .3s,
+
+    border .3s;
+
+}
